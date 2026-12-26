@@ -1,0 +1,2 @@
+# The original that run.py compares with
+simhash==2.1.2
